@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% from "_macros.html" import stars, cover %}
+{% block title %}Recommandations{% endblock %}
+{% block content %}
+<h1>Recommandations</h1>
+<p class="muted">Livres du catalogue dans les genres que vous avez déjà lus, et qui ne sont pas encore dans votre bibliothèque.</p>
+
+{% if books %}
+<table class="books">
+    <thead>
+        <tr>
+            <th></th>
+            <th>Titre</th>
+            <th>Auteur</th>
+            <th>Genre</th>
+            <th>Note moyenne</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for book in books %}
+        <tr>
+            <td>{{ cover(book) }}</td>
+            <td>{{ book.title }} {% if book.year %}<span class="muted">({{ book.year }})</span>{% endif %}</td>
+            <td>{{ book.author }}</td>
+            <td>{{ book.genre }}</td>
+            <td>{{ stars(book.avg_rating) }}</td>
+            <td>
+                <form action="{{ url_for('books.take', book_id=book.id) }}" method="post">
+                    <button type="submit">Ajouter à ma liste</button>
+                </form>
+            </td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% else %}
+<p>Pas de recommandation pour le moment. Marquez des livres comme lus pour en recevoir.</p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Modifier' if book else 'Ajouter' }} un livre{% endblock %}
+{% block content %}
+<h1>{{ 'Modifier le livre' if book else 'Ajouter un livre' }}</h1>
+
+{% if not book %}
+<div class="lookup">
+    <label for="lookup-input">Rechercher le livre pour remplir le formulaire</label>
+    <input type="text" id="lookup-input" placeholder="Titre ou auteur, par exemple : le petit prince" autocomplete="off">
+    <p id="lookup-status" class="muted"></p>
+    <ul id="lookup-results"></ul>
+    <p class="muted">Les résultats viennent de votre catalogue et d'Open Library. Vous pouvez aussi remplir les champs à la main.</p>
+</div>
+{% endif %}
+
+<form method="post" class="book-form">
+    <div class="form-fields">
+        <label for="title">Titre *</label>
+        <input type="text" id="title" name="title" value="{{ form.get('title') or '' }}" maxlength="200" required>
+
+        <label for="author">Auteur *</label>
+        <input type="text" id="author" name="author" value="{{ form.get('author') or '' }}" maxlength="80" required>
+
+        <label for="genre">Genre *</label>
+        <input type="text" id="genre" name="genre" value="{{ form.get('genre') or '' }}" maxlength="50" list="genres" required>
+        <datalist id="genres">
+            <option value="Roman">
+            <option value="Classique">
+            <option value="Science-fiction">
+            <option value="Fantasy">
+            <option value="Policier">
+            <option value="Horreur">
+            <option value="Histoire">
+            <option value="Biographie">
+            <option value="Philosophie">
+            <option value="Science">
+        </datalist>
+
+        <label for="isbn">ISBN</label>
+        <input type="text" id="isbn" name="isbn" value="{{ form.get('isbn') or '' }}" maxlength="17">
+
+        <label for="pages">Nombre de pages *</label>
+        <input type="number" id="pages" name="pages" value="{{ form.get('pages') or '' }}" min="1" required>
+
+        <label for="year">Année</label>
+        <input type="number" id="year" name="year" value="{{ form.get('year') or '' }}">
+
+        <label for="cover_url">URL de couverture</label>
+        <input type="url" id="cover_url" name="cover_url" value="{{ form.get('cover_url') or '' }}">
+
+        <button type="submit">Enregistrer</button>
+        <a href="{{ url_for('books.detail', book_id=book.id) if book else url_for('books.index') }}">Annuler</a>
+    </div>
+    <div class="cover-preview">
+        <img id="cover-preview" src="{{ form.get('cover_url') or '' }}" alt="Aperçu de la couverture"
+             {% if not form.get('cover_url') %}hidden{% endif %}>
+    </div>
+</form>
+{% endblock %}

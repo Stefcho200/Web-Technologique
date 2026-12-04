@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% from "_macros.html" import stars, cover %}
+{% block title %}Tableau de bord{% endblock %}
+{% block content %}
+<h1>Tableau de bord</h1>
+
+<div class="stats">
+    <div class="stat">
+        <span class="label">Genre préféré</span>
+        <span class="value">{{ stats.favourite_genre or '-' }}</span>
+    </div>
+    <div class="stat">
+        <span class="label">Pages lues</span>
+        <span class="value">{{ stats.pages_read }}</span>
+    </div>
+    <div class="stat">
+        <span class="label">Livres lus</span>
+        <span class="value">{{ stats.books_read }}</span>
+    </div>
+    <div class="stat">
+        <span class="label">En cours</span>
+        <span class="value">{{ stats.books_reading }}</span>
+    </div>
+    <div class="stat">
+        <span class="label">À lire</span>
+        <span class="value">{{ stats.books_to_read }}</span>
+    </div>
+</div>
+
+<h2>En cours de lecture</h2>
+{% if reading %}
+<ul class="reading-list">
+    {% for book in reading %}
+    {% set pct = (book.current_page * 100 / book.pages)|round|int %}
+    <li>
+        <a href="{{ url_for('books.detail', book_id=book.id) }}">{{ book.title }}</a> - {{ book.author }}
+        <div class="progress"><div style="width: {{ pct }}%"></div></div>
+        <span class="muted">page {{ book.current_page }} sur {{ book.pages }} ({{ pct }} %)</span>
+    </li>
+    {% endfor %}
+</ul>
+{% else %}
+<p class="muted">Aucun livre en cours.</p>
+{% endif %}
+
+<h2>Top 3 des livres les mieux notés</h2>
+<p class="muted">Classement calculé sur les notes de tous les utilisateurs.</p>
+{% if stats.top_rated %}
+<ol class="top">
+    {% for book in stats.top_rated %}
+    <li>
+        {{ cover(book) }}
+        <div>
+            <strong>{{ book.title }}</strong><br>
+            {{ book.author }}<br>
+            {{ stars(book.avg_rating) }} <span class="muted">({{ book.review_count }} avis)</span>
+        </div>
+    </li>
+    {% endfor %}
+</ol>
+{% else %}
+<p class="muted">Aucune note pour le moment.</p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,17 @@
+{% macro stars(rating) -%}
+    {%- if rating -%}
+        <span class="stars" title="{{ rating }} / 5">
+            {%- for i in range(1, 6) -%}{{ '★' if i <= rating|round(0, 'common') else '☆' }}{%- endfor -%}
+        </span> {{ rating }}
+    {%- else -%}
+        <span class="muted">pas encore noté</span>
+    {%- endif -%}
+{%- endmacro %}
+
+{% macro cover(book, size='small') -%}
+    {% if book.cover_url %}
+        <img class="cover {{ size }}" src="{{ book.cover_url }}" alt="Couverture de {{ book.title }}" loading="lazy">
+    {% else %}
+        <div class="cover {{ size }} no-cover">Pas de couverture</div>
+    {% endif %}
+{%- endmacro %}

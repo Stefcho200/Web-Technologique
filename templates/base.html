@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Bibliothèque{% endblock %} - Ma bibliothèque</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+    <div class="container header-inner">
+        <a class="logo" href="{{ url_for('dashboard.home') }}">Ma bibliothèque</a>
+        {% if g.user %}
+        <nav>
+            <a href="{{ url_for('dashboard.index') }}">Tableau de bord</a>
+            <a href="{{ url_for('books.index') }}">Mes livres</a>
+            <a href="{{ url_for('books.add') }}">Ajouter un livre</a>
+            <a href="{{ url_for('dashboard.recommendations') }}">Recommandations</a>
+            <span class="user">{{ g.user.email }}</span>
+            <form action="{{ url_for('auth.logout') }}" method="post" class="inline">
+                <button type="submit" class="link">Déconnexion</button>
+            </form>
+        </nav>
+        {% else %}
+        <nav>
+            <a href="{{ url_for('auth.login') }}">Connexion</a>
+            <a href="{{ url_for('auth.register') }}">Inscription</a>
+        </nav>
+        {% endif %}
+    </div>
+</header>
+
+<main class="container">
+    {% for category, message in get_flashed_messages(with_categories=true) %}
+        <p class="flash {{ category }}">{{ message }}</p>
+    {% endfor %}
+    {% block content %}{% endblock %}
+</main>
+
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>

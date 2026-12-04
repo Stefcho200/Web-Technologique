@@ -1,0 +1,386 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #222;
+    background: #f5f5f2;
+}
+
+a {
+    color: #1a5a96;
+}
+
+h1 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 19px;
+    margin-top: 30px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 4px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+header {
+    background: #2d3e50;
+    color: #fff;
+    margin-bottom: 24px;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+header a,
+header button.link {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 16px;
+}
+
+header a:hover,
+header button.link:hover {
+    text-decoration: underline;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+    margin-left: 0 !important;
+}
+
+header .user {
+    margin-left: 16px;
+    color: #c8d2dc;
+    font-size: 13px;
+}
+
+main {
+    padding-bottom: 40px;
+}
+
+.narrow {
+    max-width: 360px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 3px;
+    font-weight: bold;
+}
+
+input[type=text],
+input[type=email],
+input[type=password],
+input[type=number],
+input[type=url],
+select,
+textarea {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    font: inherit;
+    background: #fff;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    margin-top: 12px;
+    padding: 6px 14px;
+    border: 1px solid #1a5a96;
+    border-radius: 3px;
+    background: #1a5a96;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #154a7c;
+}
+
+button.link {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    color: #1a5a96;
+    text-decoration: underline;
+}
+
+button.danger {
+    color: #a33;
+}
+
+form.inline,
+form.inline label,
+form.inline select {
+    display: inline;
+    width: auto;
+}
+
+input.short {
+    width: 90px;
+}
+
+.muted {
+    color: #777;
+    font-size: 13px;
+}
+
+.flash {
+    padding: 8px 12px;
+    border-left: 4px solid #4a8a4a;
+    background: #e9f3e9;
+}
+
+.flash.error {
+    border-left-color: #b33;
+    background: #f8e6e6;
+}
+
+/* recherche */
+.search {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.search input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.search select {
+    width: auto;
+}
+
+.search button {
+    margin-top: 0;
+}
+
+/* tableaux */
+table.books {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+table.books th,
+table.books td {
+    padding: 6px 8px;
+    border-bottom: 1px solid #e3e3e3;
+    text-align: left;
+    vertical-align: middle;
+}
+
+table.books th {
+    background: #eceae4;
+    font-size: 13px;
+}
+
+table.books button {
+    margin-top: 0;
+    font-size: 13px;
+    padding: 4px 8px;
+}
+
+table.info th {
+    text-align: left;
+    padding-right: 20px;
+    font-weight: normal;
+    color: #666;
+}
+
+/* couvertures */
+.cover {
+    display: block;
+    object-fit: cover;
+    background: #ddd;
+}
+
+.cover.small {
+    width: 40px;
+    height: 60px;
+}
+
+.cover.large {
+    width: 180px;
+    height: 270px;
+}
+
+.no-cover {
+    font-size: 10px;
+    color: #777;
+    text-align: center;
+    padding-top: 8px;
+}
+
+.cover-preview img {
+    max-width: 180px;
+    border: 1px solid #ccc;
+}
+
+.book-form {
+    display: flex;
+    gap: 30px;
+}
+
+.form-fields {
+    flex: 1;
+    max-width: 480px;
+}
+
+.book-detail {
+    display: flex;
+    gap: 24px;
+}
+
+.book-detail h1 {
+    margin-bottom: 0;
+}
+
+.author {
+    margin-top: 2px;
+    font-size: 17px;
+    color: #555;
+}
+
+.actions {
+    margin-top: 12px;
+}
+
+.review-text {
+    white-space: pre-wrap;
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #e3e3e3;
+}
+
+/* progression */
+.progress {
+    height: 14px;
+    background: #ddd;
+    border-radius: 3px;
+    overflow: hidden;
+    max-width: 400px;
+    margin-top: 8px;
+}
+
+.progress div {
+    height: 100%;
+    background: #4a8a4a;
+}
+
+.progress.small {
+    height: 6px;
+    width: 100px;
+    margin-top: 3px;
+}
+
+.stars {
+    color: #c08a00;
+    letter-spacing: 1px;
+}
+
+/* dashboard */
+.stats {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 10px 16px;
+    min-width: 150px;
+}
+
+.stat .label {
+    display: block;
+    font-size: 13px;
+    color: #666;
+}
+
+.stat .value {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.reading-list {
+    list-style: none;
+    padding: 0;
+}
+
+.reading-list li {
+    margin-bottom: 14px;
+}
+
+ol.top li {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 640px) {
+    .book-detail,
+    .book-form {
+        flex-direction: column;
+    }
+
+    table.books th:nth-child(4),
+    table.books td:nth-child(4) {
+        display: none;
+    }
+}
+
+/* recherche pour remplir le formulaire d'ajout */
+.lookup {
+    max-width: 640px;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 10px 14px;
+    margin-bottom: 20px;
+}
+
+.lookup label {
+    margin-top: 0;
+}
+
+#lookup-results {
+    margin: 6px 0;
+    padding-left: 18px;
+}
+
+#lookup-results li {
+    margin-bottom: 4px;
+}
+
+#lookup-results button {
+    text-align: left;
+}

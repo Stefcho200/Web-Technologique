@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% from "_macros.html" import stars, cover %}
+{% block title %}Mes livres{% endblock %}
+{% block content %}
+<h1>Mes livres</h1>
+
+<form method="get" class="search">
+    <input type="text" name="q" value="{{ q }}" placeholder="Titre, auteur ou genre">
+    <select name="status">
+        <option value="">Tous les statuts</option>
+        {% for s in statuses %}
+            <option value="{{ s }}" {% if s == status %}selected{% endif %}>{{ s }}</option>
+        {% endfor %}
+    </select>
+    <button type="submit">Rechercher</button>
+    {% if q or status %}<a href="{{ url_for('books.index') }}">Effacer</a>{% endif %}
+</form>
+
+{% if books %}
+<table class="books">
+    <thead>
+        <tr>
+            <th></th>
+            <th>Titre</th>
+            <th>Auteur</th>
+            <th>Genre</th>
+            <th>Statut</th>
+            <th>Note moyenne</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for book in books %}
+        <tr>
+            <td>{{ cover(book) }}</td>
+            <td><a href="{{ url_for('books.detail', book_id=book.id) }}">{{ book.title }}</a>
+                {% if book.year %}<span class="muted">({{ book.year }})</span>{% endif %}</td>
+            <td>{{ book.author }}</td>
+            <td>{{ book.genre }}</td>
+            <td>
+                {{ book.status }}
+                {% if book.status == 'En cours de lecture' %}
+                    <div class="progress small"><div style="width: {{ (book.current_page * 100 / book.pages)|round|int }}%"></div></div>
+                {% endif %}
+            </td>
+            <td>{{ stars(book.avg_rating) }}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+<p class="muted">{{ books|length }} livre(s)</p>
+{% elif q or status %}
+<p>Aucun livre ne correspond à votre recherche.</p>
+{% else %}
+<p>Votre bibliothèque est vide. <a href="{{ url_for('books.add') }}">Ajoutez votre premier livre</a>.</p>
+{% endif %}
+{% endblock %}

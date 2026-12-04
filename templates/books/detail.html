@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+{% from "_macros.html" import stars, cover %}
+{% block title %}{{ book.title }}{% endblock %}
+{% block content %}
+<div class="book-detail">
+    <div>{{ cover(book, 'large') }}</div>
+
+    <div class="book-info">
+        <h1>{{ book.title }}</h1>
+        <p class="author">{{ book.author }}</p>
+
+        <table class="info">
+            <tr><th>Genre</th><td>{{ book.genre }}</td></tr>
+            <tr><th>Pages</th><td>{{ book.pages }}</td></tr>
+            <tr><th>Année</th><td>{{ book.year or '-' }}</td></tr>
+            <tr><th>ISBN</th><td>{{ book.isbn or '-' }}</td></tr>
+            <tr><th>Note moyenne</th><td>{{ stars(book.avg_rating) }}
+                {% if book.review_count %}<span class="muted">sur {{ book.review_count }} avis</span>{% endif %}</td></tr>
+        </table>
+
+        <div class="actions">
+            {% if book.added_by == g.user.id %}
+                <a href="{{ url_for('books.edit', book_id=book.id) }}">Modifier</a> |
+            {% endif %}
+            <form action="{{ url_for('books.delete', book_id=book.id) }}" method="post" class="inline"
+                  id="delete-form" data-book-id="{{ book.id }}">
+                <button type="submit" class="link danger">Retirer de ma bibliothèque</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<section>
+    <h2>Ma lecture</h2>
+    <form action="{{ url_for('books.change_status', book_id=book.id) }}" method="post" class="inline">
+        <label for="status">Statut :</label>
+        <select name="status" id="status">
+            {% for s in statuses %}
+                <option value="{{ s }}" {% if s == book.status %}selected{% endif %}>{{ s }}</option>
+            {% endfor %}
+        </select>
+        <button type="submit">Changer</button>
+    </form>
+
+    <p class="muted">
+        Ajouté le {{ book.added_at[:10] }}
+        {% if book.started_at %} - commencé le {{ book.started_at[:10] }}{% endif %}
+        {% if book.finished_at %} - terminé le {{ book.finished_at[:10] }}{% endif %}
+    </p>
+
+    {% if book.status == 'En cours de lecture' %}
+    <form action="{{ url_for('books.progress', book_id=book.id) }}" method="post" id="progress-form"
+          data-book-id="{{ book.id }}" data-pages="{{ book.pages }}">
+        <label for="current_page">Page actuelle :</label>
+        <input type="number" name="current_page" id="current_page" value="{{ book.current_page }}"
+               min="0" max="{{ book.pages }}" class="short">
+        <span>/ {{ book.pages }}</span>
+        <button type="submit">Mettre à jour</button>
+        <span id="progress-message" class="muted"></span>
+    </form>
+    {% set pct = (book.current_page * 100 / book.pages)|round|int %}
+    <div class="progress"><div id="progress-bar" style="width: {{ pct }}%"></div></div>
+    <p id="progress-text">{{ pct }} %</p>
+    {% endif %}
+</section>
+
+<section>
+    <h2>Ma critique</h2>
+    {% if review %}
+        <p>{{ stars(review.rating) }} <span class="muted">le {{ review.created_at[:10] }}</span></p>
+        <p class="review-text">{{ review.comment }}</p>
+    {% elif book.status == 'Lu' %}
+        <form action="{{ url_for('reviews.create', book_id=book.id) }}" method="post">
+            <label for="rating">Note</label>
+            <select name="rating" id="rating" required>
+                <option value="">--</option>
+                <option value="5">5 - Excellent</option>
+                <option value="4">4 - Très bien</option>
+                <option value="3">3 - Bien</option>
+                <option value="2">2 - Moyen</option>
+                <option value="1">1 - Mauvais</option>
+            </select>
+
+            <label for="comment">Critique</label>
+            <textarea name="comment" id="comment" rows="5" maxlength="5000" required></textarea>
+
+            <button type="submit">Publier</button>
+        </form>
+    {% else %}
+        <p class="muted">Vous pourrez écrire une critique quand le livre sera marqué comme lu.</p>
+    {% endif %}
+</section>
+{% endblock %}

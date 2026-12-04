@@ -1,0 +1,488 @@
+[
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "isbn": "9780441010622",
+    "genre": "Science-fiction",
+    "pages": 604,
+    "year": 1965,
+    "cover_url": "https://covers.openlibrary.org/b/id/11481354-M.jpg"
+  },
+  {
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "isbn": "9780007270422",
+    "genre": "Science-fiction",
+    "pages": 240,
+    "year": 1951,
+    "cover_url": "https://covers.openlibrary.org/b/id/14612610-M.jpg"
+  },
+  {
+    "title": "Nineteen Eighty-Four",
+    "author": "George Orwell",
+    "isbn": "9789571913100",
+    "genre": "Science-fiction",
+    "pages": 318,
+    "year": 1949,
+    "cover_url": "https://covers.openlibrary.org/b/id/9267242-M.jpg"
+  },
+  {
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "isbn": "9782266002615",
+    "genre": "Science-fiction",
+    "pages": 241,
+    "year": 1932,
+    "cover_url": "https://covers.openlibrary.org/b/id/8231823-M.jpg"
+  },
+  {
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "isbn": "9781455106325",
+    "genre": "Science-fiction",
+    "pages": 190,
+    "year": 1953,
+    "cover_url": "https://covers.openlibrary.org/b/id/12993656-M.jpg"
+  },
+  {
+    "title": "Neuromancer",
+    "author": "William Gibson",
+    "isbn": "9783608504880",
+    "genre": "Science-fiction",
+    "pages": 317,
+    "year": 1984,
+    "cover_url": "https://covers.openlibrary.org/b/id/283860-M.jpg"
+  },
+  {
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "isbn": "9783453050266",
+    "genre": "Science-fiction",
+    "pages": 304,
+    "year": 1969,
+    "cover_url": "https://covers.openlibrary.org/b/id/10618463-M.jpg"
+  },
+  {
+    "title": "Hyperion",
+    "author": "Dan Simmons",
+    "isbn": "9782266173278",
+    "genre": "Science-fiction",
+    "pages": 481,
+    "year": 1989,
+    "cover_url": "https://covers.openlibrary.org/b/id/380332-M.jpg"
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "isbn": "9788482645957",
+    "genre": "Fantasy",
+    "pages": 310,
+    "year": 1937,
+    "cover_url": "https://covers.openlibrary.org/b/id/14627509-M.jpg"
+  },
+  {
+    "title": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien",
+    "isbn": "9788445073728",
+    "genre": "Fantasy",
+    "pages": 492,
+    "year": 1954,
+    "cover_url": "https://covers.openlibrary.org/b/id/14627060-M.jpg"
+  },
+  {
+    "title": "A Game of Thrones",
+    "author": "George R.R. Martin",
+    "isbn": "9786073128834",
+    "genre": "Fantasy",
+    "pages": 801,
+    "year": 1996,
+    "cover_url": "https://covers.openlibrary.org/b/id/9269962-M.jpg"
+  },
+  {
+    "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss",
+    "isbn": "9780756405892",
+    "genre": "Fantasy",
+    "pages": 736,
+    "year": 2007,
+    "cover_url": "https://covers.openlibrary.org/b/id/11480483-M.jpg"
+  },
+  {
+    "title": "A Wizard of Earthsea",
+    "author": "Ursula K. Le Guin",
+    "isbn": "9788374692274",
+    "genre": "Fantasy",
+    "pages": 205,
+    "year": 1968,
+    "cover_url": "https://covers.openlibrary.org/b/id/13617691-M.jpg"
+  },
+  {
+    "title": "The Colour of Magic",
+    "author": "Terry Pratchett",
+    "isbn": "9780861403240",
+    "genre": "Fantasy",
+    "pages": 239,
+    "year": 1983,
+    "cover_url": "https://covers.openlibrary.org/b/id/14647238-M.jpg"
+  },
+  {
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "isbn": "9782840116462",
+    "genre": "Fantasy",
+    "pages": 302,
+    "year": 1997,
+    "cover_url": "https://covers.openlibrary.org/b/id/15155833-M.jpg"
+  },
+  {
+    "title": "Murder on the Orient Express",
+    "author": "Agatha Christie",
+    "isbn": "9780563406907",
+    "genre": "Policier",
+    "pages": 240,
+    "year": 1933,
+    "cover_url": "https://covers.openlibrary.org/b/id/11100465-M.jpg"
+  },
+  {
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "isbn": "9780007234523",
+    "genre": "Policier",
+    "pages": 222,
+    "year": 1939,
+    "cover_url": "https://covers.openlibrary.org/b/id/11172296-M.jpg"
+  },
+  {
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "isbn": "9781077188105",
+    "genre": "Policier",
+    "pages": 207,
+    "year": 1902,
+    "cover_url": "https://covers.openlibrary.org/b/id/8063264-M.jpg"
+  },
+  {
+    "title": "The Girl with the Dragon Tattoo",
+    "author": "Stieg Larsson",
+    "isbn": "9780307454546",
+    "genre": "Policier",
+    "pages": 465,
+    "year": 2005,
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780307454546-M.jpg"
+  },
+  {
+    "title": "The Big Sleep",
+    "author": "Raymond Chandler",
+    "isbn": "9781597770521",
+    "genre": "Policier",
+    "pages": 229,
+    "year": 1939,
+    "cover_url": "https://covers.openlibrary.org/b/id/7268475-M.jpg"
+  },
+  {
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "isbn": "9783596032198",
+    "genre": "Policier",
+    "pages": 475,
+    "year": 2012,
+    "cover_url": "https://covers.openlibrary.org/b/id/8368314-M.jpg"
+  },
+  {
+    "title": "The Name of the Rose",
+    "author": "Umberto Eco",
+    "isbn": "9780156001311",
+    "genre": "Policier",
+    "pages": 518,
+    "year": 1983,
+    "cover_url": "https://covers.openlibrary.org/b/id/15023290-M.jpg"
+  },
+  {
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "isbn": "9788497937078",
+    "genre": "Classique",
+    "pages": 520,
+    "year": 1862,
+    "cover_url": "https://covers.openlibrary.org/b/id/12721865-M.jpg"
+  },
+  {
+    "title": "Madame Bovary",
+    "author": "Gustave Flaubert",
+    "isbn": "9786055411756",
+    "genre": "Classique",
+    "pages": 351,
+    "year": 1856,
+    "cover_url": "https://covers.openlibrary.org/b/id/12993424-M.jpg"
+  },
+  {
+    "title": "Le Comte de Monte-Cristo",
+    "author": "Alexandre Dumas",
+    "isbn": "9781410508041",
+    "genre": "Classique",
+    "pages": 599,
+    "year": 1844,
+    "cover_url": "https://covers.openlibrary.org/b/id/14566393-M.jpg"
+  },
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "isbn": "9781772265590",
+    "genre": "Classique",
+    "pages": 351,
+    "year": 1813,
+    "cover_url": "https://covers.openlibrary.org/b/id/14348537-M.jpg"
+  },
+  {
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "isbn": "9781616000653",
+    "genre": "Classique",
+    "pages": 582,
+    "year": 1866,
+    "cover_url": "https://covers.openlibrary.org/b/id/15183762-M.jpg"
+  },
+  {
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "isbn": "9788497941648",
+    "genre": "Classique",
+    "pages": 496,
+    "year": 1878,
+    "cover_url": "https://covers.openlibrary.org/b/id/12327215-M.jpg"
+  },
+  {
+    "title": "Germinal",
+    "author": "Émile Zola",
+    "isbn": "9782040150778",
+    "genre": "Classique",
+    "pages": 499,
+    "year": 1885,
+    "cover_url": "https://covers.openlibrary.org/b/id/8236935-M.jpg"
+  },
+  {
+    "title": "L'Étranger",
+    "author": "Albert Camus",
+    "isbn": "9780241107782",
+    "genre": "Roman",
+    "pages": 143,
+    "year": 1942,
+    "cover_url": "https://covers.openlibrary.org/b/id/13151269-M.jpg"
+  },
+  {
+    "title": "Le Petit Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "isbn": "9786056919084",
+    "genre": "Roman",
+    "pages": 96,
+    "year": 1943,
+    "cover_url": "https://covers.openlibrary.org/b/id/10708272-M.jpg"
+  },
+  {
+    "title": "One Hundred Years of Solitude",
+    "author": "Gabriel García Márquez",
+    "isbn": "9780060883287",
+    "genre": "Roman",
+    "pages": 417,
+    "year": 1967,
+    "cover_url": "https://covers.openlibrary.org/b/id/15185412-M.jpg"
+  },
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "isbn": "9787544726436",
+    "genre": "Roman",
+    "pages": 185,
+    "year": 1925,
+    "cover_url": "https://covers.openlibrary.org/b/id/10590366-M.jpg"
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "isbn": "9789755706849",
+    "genre": "Roman",
+    "pages": 320,
+    "year": 1960,
+    "cover_url": "https://covers.openlibrary.org/b/id/14351077-M.jpg"
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "isbn": "9780745118345",
+    "genre": "Roman",
+    "pages": 240,
+    "year": 1951,
+    "cover_url": "https://covers.openlibrary.org/b/id/9273490-M.jpg"
+  },
+  {
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "isbn": "9780062315007",
+    "genre": "Roman",
+    "pages": 197,
+    "year": 1988,
+    "cover_url": "https://covers.openlibrary.org/b/id/15075893-M.jpg"
+  },
+  {
+    "title": "Norwegian Wood",
+    "author": "Haruki Murakami",
+    "isbn": "9787540704605",
+    "genre": "Roman",
+    "pages": 389,
+    "year": 1987,
+    "cover_url": "https://covers.openlibrary.org/b/id/2237620-M.jpg"
+  },
+  {
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "isbn": "9788429775174",
+    "genre": "Histoire",
+    "pages": 456,
+    "year": 2011,
+    "cover_url": "https://covers.openlibrary.org/b/id/8634250-M.jpg"
+  },
+  {
+    "title": "Guns, Germs, and Steel",
+    "author": "Jared Diamond",
+    "isbn": "9781586638634",
+    "genre": "Histoire",
+    "pages": 528,
+    "year": 1997,
+    "cover_url": "https://covers.openlibrary.org/b/id/7884018-M.jpg"
+  },
+  {
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "isbn": "9780582402324",
+    "genre": "Histoire",
+    "pages": 283,
+    "year": 1947,
+    "cover_url": "https://covers.openlibrary.org/b/id/13521319-M.jpg"
+  },
+  {
+    "title": "SPQR",
+    "author": "Mary Beard",
+    "isbn": "9788498929553",
+    "genre": "Histoire",
+    "pages": 644,
+    "year": 2015,
+    "cover_url": "https://covers.openlibrary.org/b/id/7418788-M.jpg"
+  },
+  {
+    "title": "Steve Jobs",
+    "author": "Walter Isaacson",
+    "isbn": "9781982176860",
+    "genre": "Biographie",
+    "pages": 664,
+    "year": 2011,
+    "cover_url": "https://covers.openlibrary.org/b/id/12374726-M.jpg"
+  },
+  {
+    "title": "Long Walk to Freedom",
+    "author": "Nelson Mandela",
+    "isbn": "9780030565816",
+    "genre": "Biographie",
+    "pages": 643,
+    "year": 1994,
+    "cover_url": "https://covers.openlibrary.org/b/id/12702407-M.jpg"
+  },
+  {
+    "title": "Becoming",
+    "author": "Michelle Obama",
+    "isbn": "9789506445225",
+    "genre": "Biographie",
+    "pages": 480,
+    "year": 2018,
+    "cover_url": "https://covers.openlibrary.org/b/id/8824664-M.jpg"
+  },
+  {
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "isbn": "9781463730321",
+    "genre": "Philosophie",
+    "pages": 203,
+    "year": 180,
+    "cover_url": "https://covers.openlibrary.org/b/id/211529-M.jpg"
+  },
+  {
+    "title": "Thus Spoke Zarathustra",
+    "author": "Friedrich Nietzsche",
+    "isbn": "9780368886317",
+    "genre": "Philosophie",
+    "pages": 252,
+    "year": 1883,
+    "cover_url": "https://covers.openlibrary.org/b/id/11161281-M.jpg"
+  },
+  {
+    "title": "The Republic",
+    "author": "Plato",
+    "isbn": "9780140455113",
+    "genre": "Philosophie",
+    "pages": 387,
+    "year": null,
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780140455113-M.jpg"
+  },
+  {
+    "title": "Le Mythe de Sisyphe",
+    "author": "Albert Camus",
+    "isbn": "9781533527882",
+    "genre": "Philosophie",
+    "pages": 169,
+    "year": 1941,
+    "cover_url": "https://covers.openlibrary.org/b/id/1014395-M.jpg"
+  },
+  {
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "isbn": "9789607023025",
+    "genre": "Science",
+    "pages": 241,
+    "year": 1988,
+    "cover_url": "https://covers.openlibrary.org/b/id/10432365-M.jpg"
+  },
+  {
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "isbn": "9788434583634",
+    "genre": "Science",
+    "pages": 352,
+    "year": 1976,
+    "cover_url": "https://covers.openlibrary.org/b/id/133936-M.jpg"
+  },
+  {
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "isbn": "9781537058504",
+    "genre": "Science",
+    "pages": 354,
+    "year": 1980,
+    "cover_url": "https://covers.openlibrary.org/b/id/8283901-M.jpg"
+  },
+  {
+    "title": "The Shining",
+    "author": "Stephen King",
+    "isbn": "9788484504672",
+    "genre": "Horreur",
+    "pages": 506,
+    "year": 1977,
+    "cover_url": "https://covers.openlibrary.org/b/id/12376585-M.jpg"
+  },
+  {
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "isbn": "9781449552107",
+    "genre": "Horreur",
+    "pages": 384,
+    "year": 1897,
+    "cover_url": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
+  },
+  {
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "isbn": "9788594540188",
+    "genre": "Horreur",
+    "pages": 291,
+    "year": 1818,
+    "cover_url": "https://covers.openlibrary.org/b/id/15266215-M.jpg"
+  }
+]
